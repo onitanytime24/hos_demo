@@ -1,0 +1,26 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/12zzghlqdi8c5.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+8:I[47257,["$2"],"ClientPageRoot"]
+9:"/_next/static/chunks/13a91ab6l-3o3.js"
+a:I[31713,["$2","$9"],"default"]
+d:I[97367,["$2"],"OutletBoundary"]
+e:"$Sreact.suspense"
+11:"ViewportBoundary"
+12:I[97367,["$2"],"$11"]
+13:"MetadataBoundary"
+14:I[97367,["$2"],"$13"]
+:HL["/_next/static/chunks/3oz6-crhw5m8t.css","style"]
+6:X
+7:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L8",null,{"Component":"$a","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@b","$@c"]}}],[["$","script","script-0",{"src":"/_next/static/chunks/13a91ab6l-3o3.js","async":true}]],["$","$Ld",null,{"children":["$","$e",null,{"name":"Next.MetadataOutlet","children":"$@f"}]}]]}],"p":"$@10","v":null,"s":"$6"}}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3oz6-crhw5m8t.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/12zzghlqdi8c5.js","async":true}]],["$","html",null,{"lang":"en","className":"_0bjUvq_variable qlTNSG_variable scroll-smooth","children":[["$","head",null,{"children":["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"MedicalClinic\",\"name\":\"Sahyadri Care Polyclinic & Nursing Home\",\"alternateName\":\"सह्याद्री केअर पॉलीक्लिनिक आणि नर्सिंग होम\",\"image\":\"https://sahyadricare.demo/logo.png\",\"telephone\":\"+919876543210\",\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"Plot 14, Near Bremen Chowk, Aundh\",\"addressLocality\":\"Pune\",\"addressRegion\":\"Maharashtra\",\"postalCode\":\"411007\",\"addressCountry\":\"IN\"},\"geo\":{\"@type\":\"GeoCoordinates\",\"latitude\":18.559,\"longitude\":73.814},\"url\":\"https://sahyadricare.demo\",\"paymentAccepted\":\"Cash, Credit Card, UPI, Insurance\",\"priceRange\":\"₹₹\",\"openingHoursSpecification\":{\"@type\":\"OpeningHoursSpecification\",\"dayOfWeek\":[\"Monday\",\"Tuesday\",\"Wednesday\",\"Thursday\",\"Friday\",\"Saturday\",\"Sunday\"],\"opens\":\"00:00\",\"closes\":\"23:59\"}}"}}]}],["$","body",null,{"className":"font-sans antialiased text-slate-900 bg-slate-50 selection:bg-teal-500 selection:text-white pb-20 md:pb-0","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}]]}]]}],"p":"$@5","v":null,"s":"$6"},"c":"$Q7"},"h":{"r":["$","$1","h",{"children":[null,["$","$L12",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L14",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Sahyadri Care Polyclinic & Nursing Home | Pune | Maharashtra Clinical Establishments Act 2026 Compliant"}],["$","meta","1",{"name":"description","content":"Multispecialty clinic and nursing home in Pune, Maharashtra. 100% compliant with Maharashtra Clinical Establishments (Registration and Regulation) Bill, 2026. Transparent trilingual rates, 24/7 emergency care, and expert doctors."}],["$","meta","2",{"name":"keywords","content":"Sahyadri Care, Pune Nursing Home, Maharashtra Clinical Establishments Bill 2026, Transparent Rate Card, OPD, Emergency Care, MMC Registered Doctors"}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@15","v":null,"s":"$6"}},"u":"$@16","b":"6FjMlLOVeCCmnopozQWUz"}
+b:{}
+c:"$7:0:1:d:r:props:children:0:props:serverProvidedParams:params"
+f:null
+6:300
+16:true
+6:C
+5:"$undefined"
+15:"$undefined"
+10:"$undefined"
